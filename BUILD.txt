@@ -1,0 +1,8 @@
+LifeRelay AI 2.0.0
+Open Track simulation prototype
+22 December 2026
+Source revision bcd50ad29ef3ac2559a29e7b325af2b4e960ddab
+Parent b2f976c64f7ca9e28d3885eb04f601b40edb3ecf
+Python 3.12.16, SQLite 3.55.0, Linux x86_64, Node v24.24.0 for development checks
+Verified with the local simulation policy. No external adapters.
+The source revision excludes generated evidence, user guide, build metadata and checksums.

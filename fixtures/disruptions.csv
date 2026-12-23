@@ -1,0 +1,3 @@
+event_id,case_id,type,occurred_at,target_id,simulation
+sim-event-001,sim-case-00000,RESOURCE_UNAVAILABLE,2027-01-01T00:30:00Z,sim-resource-000,SIMULATED
+sim-event-002,sim-case-00000,ROAD_CLOSED,2027-01-01T00:45:00Z,sim-edge-000,SIMULATED

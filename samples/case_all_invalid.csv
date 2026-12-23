@@ -1,0 +1,2 @@
+schema_version,case_id,source,raw_ref,created_at,location_node_id,simulation
+1.0,sim-case-bad,CSV_SIM,,2027-01-01T00:00:00Z,,true

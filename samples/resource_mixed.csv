@@ -1,0 +1,4 @@
+schema_version,resource_id,kind,status,location_node_id,capacity_units,updated_at,expires_at,simulation
+1.0,sim-resource-001,AMBULANCE,AVAILABLE,sim-node-01,1,2027-01-01T00:00:00Z,2027-01-01T23:45:00Z,true
+1.0,sim-resource-002,AMBULANCE,AVAILABLE,sim-node-02,-1,2027-01-01T00:00:00Z,2027-01-01T23:45:00Z,true
+1.0,sim-resource-003,HOSPITAL,AVAILABLE,sim-node-03,2,2027-01-01T23:45:00Z,2027-01-01T00:00:00Z,true

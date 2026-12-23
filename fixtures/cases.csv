@@ -1,0 +1,13 @@
+schema_version,case_id,source,raw_ref,created_at,location_node_id,simulation
+1.0,sim-case-00000,CSV_SIM,fixture://sim-case-00000,2027-01-01T00:00:00Z,sim-node-13,true
+1.0,sim-case-00001,CSV_SIM,fixture://sim-case-00001,2027-01-01T00:01:00Z,sim-node-18,true
+1.0,sim-case-00002,CSV_SIM,fixture://sim-case-00002,2027-01-01T00:02:00Z,sim-node-12,true
+1.0,sim-case-00003,CSV_SIM,fixture://sim-case-00003,2027-01-01T00:03:00Z,sim-node-11,true
+1.0,sim-case-00004,CSV_SIM,fixture://sim-case-00004,2027-01-01T00:04:00Z,sim-node-07,true
+1.0,sim-case-00005,CSV_SIM,fixture://sim-case-00005,2027-01-01T00:05:00Z,sim-node-04,true
+1.0,sim-case-00006,CSV_SIM,fixture://sim-case-00006,2027-01-01T00:06:00Z,sim-node-16,true
+1.0,sim-case-00007,CSV_SIM,fixture://sim-case-00007,2027-01-01T00:07:00Z,sim-node-15,true
+1.0,sim-case-00008,CSV_SIM,fixture://sim-case-00008,2027-01-01T00:08:00Z,sim-node-02,true
+1.0,sim-case-00009,CSV_SIM,fixture://sim-case-00009,2027-01-01T00:09:00Z,sim-node-24,true
+1.0,sim-case-00010,CSV_SIM,fixture://sim-case-00010,2027-01-01T00:10:00Z,sim-node-01,true
+1.0,sim-case-00011,CSV_SIM,fixture://sim-case-00011,2027-01-01T00:11:00Z,sim-node-03,true

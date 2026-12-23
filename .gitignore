@@ -1,0 +1,4 @@
+__pycache__/
+run/
+practice/
+*.sqlite3*

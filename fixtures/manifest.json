@@ -1,0 +1,24 @@
+{
+  "assumptions": {
+    "capacity_unit": "slot",
+    "grid": "fictional abstract 5x5, not real coordinates",
+    "no_feasible_scenario": "resource 019 unavailable; test cases can set all resources unavailable",
+    "resource_ttl_min": 360,
+    "road": "bidirectional edges; constant speeds; no live data",
+    "simulation_deadline": "not embedded in case data; benchmark/test harness must configure explicit fixture values"
+  },
+  "base_time_utc": "2027-01-01T00:00:00Z",
+  "case_count": 12,
+  "generator_version": "1.0",
+  "label": "SIMULATED",
+  "python_runtime": "3.12.16",
+  "schema_version": "1.0",
+  "seed": 42,
+  "sha256": {
+    "cases.csv": "a0bacc0b3ed257822aebadd8451f95b4e4fe265592439f88e1fbdac183c6b41f",
+    "disruptions.csv": "f0d08c4b62e97cb12bd8eba4d45a9c9fe160791ff73e9d68c1e9d4ec30389213",
+    "edges.csv": "578554a0d406968aea01ad8fca9a9623bf5424c254d3e557f7c8bab6c8cd6bee",
+    "nodes.csv": "6bd7c5e45ba2b2b3b2dc9ff06c4be4a02c5f88c39c63002b9edbceb41aeca70a",
+    "resources.csv": "c711dfb939c7a8645b4316b80702e1ac4e443bf8060d1db0c0cc302566cf774a"
+  }
+}
